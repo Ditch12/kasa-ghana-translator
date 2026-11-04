@@ -1,0 +1,15 @@
+{
+  "name": "kasa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kasa — a translation studio and language atlas for Ghanaian languages.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "phrasebook": "node scripts/fetch-phrasebook.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
