@@ -30,6 +30,12 @@ npm run dev      # restart on file changes
 npm run phrasebook  # regenerate the phrasebook from public providers
 ```
 
+## Deploy to Netlify
+
+The repository includes `netlify.toml`, which tells Netlify to publish the `public/` directory. Connect the repository to Netlify and deploy with the default build settings; there is no build command.
+
+This serves the static interface, atlas and phrasebook. The translation, recorded voice and feedback endpoints are implemented by `server.mjs`; Netlify's static hosting does not run that server. Those API features need a separately hosted Node server or a Netlify Functions implementation.
+
 ## What works today
 
 | Language | Code | Translation route |
